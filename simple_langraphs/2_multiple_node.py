@@ -44,6 +44,8 @@ graph_builder.add_edge('node_3', END)
 # Compile the graph
 graph = graph_builder.compile()
 
+graph.get_graph().draw_mermaid_png(output_file_path="images/2_multiple_node.png")
+
 result = graph.invoke(
     {
         "messages": "Hello from langgraph-learnings!"

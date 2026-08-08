@@ -27,6 +27,7 @@ graph_builder.add_edge('process_state', END)
 
 # Compile the graph
 graph = graph_builder.compile()
+graph.get_graph().draw_mermaid_png(output_file_path="images/1_single_node.png")
 
 initial_state = {
     "data": "Hello from langgraph-learnings!",
